@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Active Directory Account Lockout | IT Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .lockout-page {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .lockout-hero {
+            padding: 35px;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            background: #161b22;
+        }
+
+        .lockout-hero h1 {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+
+        .lockout-hero p {
+            color: #b1bac4;
+            line-height: 1.7;
+        }
+
+        .lockout-tag {
+            display: inline-block;
+            padding: 6px 12px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            background: #173b2a;
+            color: #7ee2a8;
+            font-size: 0.85rem;
+        }
+
+        .lockout-section {
+            margin: 35px 0;
+        }
+
+        .lockout-section h2 {
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        .lockout-section p,
+        .lockout-section li {
+            color: #c1c9d2;
+            line-height: 1.8;
+        }
+
+        .lockout-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 18px;
+        }
+
+        .lockout-card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 10px;
+            padding: 22px;
+        }
+
+        .lockout-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .lockout-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #161b22;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .lockout-table th,
+        .lockout-table td {
+            padding: 13px;
+            text-align: left;
+            border-bottom: 1px solid #30363d;
+            color: #c1c9d2;
+        }
+
+        .lockout-table th {
+            color: #ffffff;
+            background: #212832;
+        }
+
+        .lockout-video {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 1px solid #30363d;
+        }
+
+        .lockout-video iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .lockout-highlight {
+            background: #162b40;
+            border-left: 4px solid #58a6ff;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .lockout-highlight p {
+            margin: 0;
+        }
+
+        .lockout-steps {
+            padding-left: 22px;
+        }
+
+        .lockout-steps li {
+            margin-bottom: 12px;
+        }
+
+        .lockout-back {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 20px;
+            background: #212832;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            color: #58a6ff;
+            text-decoration: none;
+        }
+
+        .lockout-back:hover {
+            background: #30363d;
+        }
+
+        @media (max-width: 600px) {
+            .lockout-page {
+                padding: 25px 15px;
+            }
+
+            .lockout-hero {
+                padding: 22px;
+            }
+
+            .lockout-hero h1 {
+                font-size: 1.6rem;
+            }
+
+            .lockout-table th,
+            .lockout-table td {
+                padding: 9px;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="lockout-page">
+
+    <!-- HERO -->
+    <section class="lockout-hero">
+        <span class="lockout-tag">Completed Lab | Active Directory</span>
+
+        <h1>Active Directory Account Lockout Investigation</h1>
+
+        <p>
+            A practical L1 IT Support incident demonstrating how to investigate
+            a domain account lockout, analyse Windows Security events, restore
+            user access and document the resolution using GLPI.
+        </p>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="lockout-section">
+        <h2>Project Overview</h2>
+
+        <p>
+            This lab simulates a real-world help desk incident involving an
+            employee who cannot access their Windows workstation because
+            their Active Directory account has been locked out.
+        </p>
+
+        <p>
+            The technician investigates the issue using Windows Event Viewer,
+            confirms the account lockout, unlocks the affected account through
+            Active Directory Users and Computers and verifies that the user
+            can successfully authenticate again.
+        </p>
+    </section>
+
+    <!-- INCIDENT -->
+    <section class="lockout-section">
+        <h2>Incident Scenario</h2>
+
+        <div class="lockout-card">
+            <h3>User: Sarah Johnson</h3>
+            <p><strong>Username:</strong> sjohnson</p>
+            <p><strong>Workstation:</strong> WIN10-CLIENT2</p>
+            <p><strong>Domain:</strong> corp.local</p>
+            <p><strong>Issue:</strong> User unable to log in due to an account lockout.</p>
+            <p>
+                Windows displayed the message:
+                "The referenced account is currently locked out and may not
+                be logged on to."
+            </p>
+        </div>
+    </section>
+
+    <!-- ENVIRONMENT -->
+    <section class="lockout-section">
+        <h2>Lab Environment</h2>
+
+        <table class="lockout-table">
+            <thead>
+                <tr>
+                    <th>Machine</th>
+                    <th>Role</th>
+                    <th>Configuration</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>DC01</td>
+                    <td>Domain Controller</td>
+                    <td>Windows Server 2022 / AD DS / DNS</td>
+                </tr>
+                <tr>
+                    <td>WIN10-CLIENT2</td>
+                    <td>User Workstation</td>
+                    <td>Windows 10 Pro</td>
+                </tr>
+                <tr>
+                    <td>IT-WS01</td>
+                    <td>Technician Workstation</td>
+                    <td>Ubuntu Linux</td>
+                </tr>
+                <tr>
+                    <td>IT-SRV01</td>
+                    <td>Ticketing Server</td>
+                    <td>Ubuntu Server / GLPI 11</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- POLICY -->
+    <section class="lockout-section">
+        <h2>Account Lockout Policy</h2>
+
+        <p>
+            The domain account lockout policy was configured through Group
+            Policy Management on DC01 to reproduce the incident in a
+            controlled environment.
+        </p>
+
+        <table class="lockout-table">
+            <thead>
+                <tr>
+                    <th>Policy Setting</th>
+                    <th>Configured Value</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Account Lockout Threshold</td>
+                    <td>3 invalid logon attempts</td>
+                </tr>
+                <tr>
+                    <td>Account Lockout Duration</td>
+                    <td>15 minutes</td>
+                </tr>
+                <tr>
+                    <td>Reset Account Lockout Counter</td>
+                    <td>15 minutes</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- TROUBLESHOOTING -->
+    <section class="lockout-section">
+        <h2>Investigation and Troubleshooting</h2>
+
+        <div class="lockout-grid">
+
+            <div class="lockout-card">
+                <h3>01. Incident Reproduction</h3>
+                <p>
+                    Reproduced the account lockout using three consecutive
+                    invalid password attempts on the user's workstation.
+                </p>
+            </div>
+
+            <div class="lockout-card">
+                <h3>02. Event Viewer Investigation</h3>
+                <p>
+                    Reviewed the Windows Security log on DC01 and filtered
+                    for Event ID 4740 to confirm the account lockout.
+                </p>
+            </div>
+
+            <div class="lockout-card">
+                <h3>03. Account Recovery</h3>
+                <p>
+                    Located Sarah's account in Active Directory Users and
+                    Computers and manually unlocked the account.
+                </p>
+            </div>
+
+            <div class="lockout-card">
+                <h3>04. Verification</h3>
+                <p>
+                    Returned to WIN10-CLIENT2 and verified that Sarah could
+                    successfully authenticate to the domain.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="lockout-highlight">
+            <p>
+                <strong>Key troubleshooting evidence:</strong>
+                Windows Security Event ID 4740 — Account was locked out.
+                This event confirmed the affected account and recorded the
+                lockout details on the domain controller.
+            </p>
+        </div>
+    </section>
+
+    <!-- RESOLUTION -->
+    <section class="lockout-section">
+        <h2>Resolution</h2>
+
+        <ol class="lockout-steps">
+            <li>Confirmed the account lockout using Windows Security Event ID 4740.</li>
+            <li>Opened Active Directory Users and Computers on DC01.</li>
+            <li>Located Sarah Johnson's domain account.</li>
+            <li>Unlocked the account through the Account properties.</li>
+            <li>Verified successful domain authentication on WIN10-CLIENT2.</li>
+            <li>Documented the investigation and resolution in GLPI.</li>
+        </ol>
+
+        <div class="lockout-highlight">
+            <p>
+                <strong>Outcome:</strong> Sarah's domain account was unlocked
+                and successful workstation access was verified. The incident
+                was documented and resolved through GLPI.
+            </p>
+        </div>
+    </section>
+
+    <!-- GLPI -->
+    <section class="lockout-section">
+        <h2>Incident Documentation – GLPI</h2>
+
+        <p>
+            The incident was managed through GLPI 11.0.11. The technician
+            reviewed the reported issue, assigned the ticket, documented
+            the troubleshooting process, recorded the corrective action
+            and marked the incident as solved.
+        </p>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="lockout-section">
+        <h2>Lab Demonstration</h2>
+
+        <p>
+            Watch the complete demonstration covering the account lockout,
+            Event Viewer investigation, Active Directory account recovery
+            and GLPI incident documentation.
+        </p>
+
+        <div class="lockout-video">
+            <iframe
+                src="https://www.youtube.com/embed/w6aDU9Lx2wg"
+                title="Active Directory Account Lockout Investigation Lab"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="lockout-section">
+        <h2>Skills Demonstrated</h2>
+
+        <div class="lockout-grid">
+
+            <div class="lockout-card">
+                <h3>Active Directory</h3>
+                <p>User account administration and account recovery.</p>
+            </div>
+
+            <div class="lockout-card">
+                <h3>Windows Troubleshooting</h3>
+                <p>Authentication issues and Security Event Log analysis.</p>
+            </div>
+
+            <div class="lockout-card">
+                <h3>Group Policy</h3>
+                <p>Account lockout policy configuration and application.</p>
+            </div>
+
+            <div class="lockout-card">
+                <h3>IT Service Management</h3>
+                <p>GLPI ticket assignment, documentation and resolution.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <a href="active-directory.html" class="lockout-back">
+        ← Back to Active Directory Labs
+    </a>
+
+</main>
+
+</body>
+</html>
