@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A Python and PyAutoGUI Windows desktop automation proof of concept using an authorised remote desktop session.">
+  <title>ChatGPT Desktop Automation | Gershy's IT Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .project-content { max-width: 950px; margin: 2rem auto; }
+    .project-content video { display:block; width:100%; max-width:900px; border-radius:10px; margin:1rem 0 2rem; }
+    .project-content img { display:block; width:100%; max-width:900px; height:auto; }
+    .project-content li { margin:.45rem 0; }
+  </style>
+</head>
+<body>
+  <main class="project-content">
+    <p><a href="index.html">&larr; Back to portfolio</a></p>
+    <h1>ChatGPT Desktop Automation</h1>
+    <p>A Windows desktop automation proof of concept using Python, PyAutoGUI, and a user-authorised remote desktop connection.</p>
+
+    <h2>Live demonstration</h2>
+    <video controls preload="metadata">
+      <source src="assets/chatgpt-desktop-automation/pyautogui-demo-video.mp4" type="video/mp4">
+      Your browser does not support embedded video.
+    </video>
+
+    <h2>Screenshot evidence</h2>
+    <img src="assets/chatgpt-desktop-automation/pyautogui-demo-screenshot.png" alt="Notepad showing the completed Python and PyAutoGUI desktop automation demonstration">
+
+    <h2>What the automation does</h2>
+    <ol>
+      <li>Opens the Windows Run dialog.</li>
+      <li>Launches Notepad.</li>
+      <li>Moves the mouse and clicks inside the editor.</li>
+      <li>Types a demonstration message using PyAutoGUI.</li>
+    </ol>
+
+    <h2>Technology used</h2>
+    <ul>
+      <li>Python 3.13 and PyAutoGUI 0.9.54</li>
+      <li>Windows desktop automation</li>
+      <li>Remote Desktop Commander for the authorised remote session</li>
+      <li>FFmpeg for screen capture and evidence preparation</li>
+    </ul>
+
+    <h2>Security and limitations</h2>
+    <p>The demo operates on a user-authorised computer. It only opens Notepad and enters sample text. It does not access accounts, send messages, or change user data. PyAutoGUI's corner failsafe remains enabled.</p>
+
+    <h2>Source code</h2>
+    <p><a href="assets/chatgpt-desktop-automation/run-demo.py">View the Python demo script</a> · <a href="assets/chatgpt-desktop-automation/README.md">Project README</a></p>
+  </main>
+</body>
+</html>
