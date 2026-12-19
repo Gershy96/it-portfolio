@@ -3,104 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Gershy's IT portfolio showcasing practical IT Support, Help Desk, Windows, Linux, Active Directory, networking and troubleshooting labs.">
-    <title>Gershy's IT Portfolio</title>
+    <meta name="description" content="Gershwin Nel's IT Support portfolio: practical Help Desk, GLPI, Windows Server, Active Directory, networking and Linux projects.">
+    <meta name="theme-color" content="#101827">
+    <title>Gershwin Nel | Junior IT Support Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="portfolio-home">
+<header class="site-header">
+    <a class="brand" href="index.html">GN<span>.</span></a>
+    <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+</header>
 
-<h1>Gershy's IT Portfolio</h1>
+<main>
+    <section class="hero">
+        <p class="eyebrow">IT SUPPORT PORTFOLIO</p>
+        <h1>Junior IT Support Technician</h1>
+        <h2>Help Desk <span>·</span> Service Desk <span>·</span> Desktop Support</h2>
+        <p class="hero-copy">I am transitioning into IT Support after more than 10 years in a structured manufacturing environment. I am building practical experience through hands-on Windows, Linux and networking labs in a VMware home lab.</p>
+        <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my projects</a>
+            <a class="button button-secondary" href="mailto:Gershynel@gmail.com">Contact me</a>
+        </div>
+        <p class="location-line">Kariega, Eastern Cape, South Africa</p>
+    </section>
 
-<p>
-    Welcome to my IT portfolio. This website showcases hands-on IT labs
-    completed in virtual Windows and Linux environments using VMware
-    Workstation. My projects demonstrate practical skills in IT support,
-    troubleshooting, Windows and Linux administration, Active Directory,
-    networking, and system management.
-</p>
+    <section class="quick-facts" aria-label="Professional highlights">
+        <div><strong>10+ years</strong><span>Manufacturing experience</span></div>
+        <div><strong>Hands-on</strong><span>IT home lab projects</span></div>
+        <div><strong>CompTIA A+</strong><span>Currently studying</span></div>
+    </section>
 
-<hr>
+    <section id="projects" class="content-section">
+        <div class="section-heading">
+            <p class="eyebrow">PRACTICAL EXPERIENCE</p>
+            <h2>Featured projects</h2>
+            <p>Practical scenarios demonstrating troubleshooting, administration and support workflows.</p>
+        </div>
+        <div class="project-grid">
+            <article class="project-card featured">
+                <p class="card-type">SERVICE DESK</p>
+                <h3>IT Support &amp; GLPI Ticketing</h3>
+                <p>Simulated a user incident involving a missing HR shared drive, investigated the fault, identified incorrect DNS configuration and documented the resolution in GLPI.</p>
+                <a href="it-support-labs.html">View IT Support projects →</a>
+            </article>
+            <article class="project-card">
+                <p class="card-type">WINDOWS SERVER</p>
+                <h3>Active Directory Administration</h3>
+                <p>Practised user and group administration, organisational units, account management, Group Policy drive mapping and software deployment.</p>
+                <a href="active-directory-administration.html">View Active Directory labs →</a>
+            </article>
+            <article class="project-card">
+                <p class="card-type">WINDOWS &amp; NETWORKING</p>
+                <h3>DNS &amp; File Share Troubleshooting</h3>
+                <p>Worked through DNS and domain connectivity issues, SMB shared folders, and share and NTFS permission configuration.</p>
+                <a href="windows-labs.html">View Windows labs →</a>
+            </article>
+            <article class="project-card">
+                <p class="card-type">LINUX ADMINISTRATION</p>
+                <h3>Linux Workstation &amp; Server</h3>
+                <p>Practised Ubuntu workstation and server administration, DNS discovery, SSH remote administration and Active Directory integration fundamentals.</p>
+                <a href="linux-labs.html">View Linux labs →</a>
+            </article>
+            <article class="project-card">
+                <p class="card-type">PYTHON AUTOMATION</p>
+                <h3>Desktop Automation Demonstration</h3>
+                <p>Built a controlled Python and PyAutoGUI proof of concept for authorised Windows desktop interactions, with a failsafe and supporting evidence.</p>
+                <a href="chatgpt-desktop-automation.html">View automation project →</a>
+            </article>
+        </div>
+    </section>
 
-<h2>Labs</h2>
+    <section id="skills" class="content-section skills-section">
+        <div class="section-heading">
+            <p class="eyebrow">TECHNICAL TOOLKIT</p>
+            <h2>Skills &amp; technologies</h2>
+        </div>
+        <div class="skill-groups">
+            <div class="skill-group"><h3>IT Support</h3><p>Help Desk workflows · GLPI ticketing · Incident documentation · Remote support · Hardware and software troubleshooting</p></div>
+            <div class="skill-group"><h3>Windows &amp; Identity</h3><p>Windows 10/11 · Windows Server 2022 · Active Directory · User and group management · Group Policy · SMB and NTFS permissions</p></div>
+            <div class="skill-group"><h3>Networking</h3><p>TCP/IP fundamentals · DNS troubleshooting · Domain connectivity · Network troubleshooting</p></div>
+            <div class="skill-group"><h3>Linux &amp; Tools</h3><p>Ubuntu · SSH · VMware Workstation · Remmina · Python · PyAutoGUI</p></div>
+        </div>
+    </section>
 
-<ul>
-    <li>
-        <a href="it-support-labs.html">IT Support &amp; Service Desk</a><br>
-        Practical help desk scenarios covering GLPI ticket management,
-        remote support, incident documentation, network reference
-        documentation, and troubleshooting common user issues.
-    </li>
+    <section id="about" class="content-section about-section">
+        <div class="section-heading">
+            <p class="eyebrow">ABOUT ME</p>
+            <h2>Moving into IT Support</h2>
+        </div>
+        <p>My previous role at The Goodyear Tire &amp; Rubber Company developed my reliability, attention to detail, teamwork and ability to follow procedures in a safety-focused, fast-paced environment. I am applying those strengths to IT through structured self-study and practical home lab projects.</p>
+        <p><strong>Professional development:</strong> CompTIA A+ — currently studying, not yet certified.</p>
+        <p><strong>Education:</strong> Grade 12, Daniel Pienaar Technical High School (2013).</p>
+    </section>
 
-    <br>
-
-    <li>
-        <a href="chatgpt-desktop-automation.html">ChatGPT Desktop Automation</a><br>
-        A Python and PyAutoGUI proof of concept demonstrating authorised
-        Windows mouse and keyboard automation, with source code and video evidence.
-    </li>
-
-    <br>
-
-    <li>
-        <a href="windows-labs.html">Windows Labs</a><br>
-        Hands-on Windows administration covering DNS troubleshooting,
-        SMB file shares, NTFS permissions, and Windows system administration.
-    </li>
-
-    <br>
-
-    <li>
-        <a href="active-directory-administration.html">
-            Active Directory Administration
-        </a><br>
-        Practical labs covering user accounts, Organizational Units,
-        security groups, Group Policy, software deployment, and other
-        core Windows Server administrative tasks.
-    </li>
-
-    <br>
-
-    <li>
-        <a href="linux-labs.html">Linux Labs</a><br>
-        Hands-on Linux administration covering Ubuntu workstations,
-        Linux servers, DNS troubleshooting, domain integration, SSH,
-        system updates, and server administration.
-    </li>
-</ul>
-
-<hr>
-
-<h2>Skills</h2>
-
-<ul>
-    <li>IT Support and Help Desk Workflows</li>
-    <li>Incident and Ticket Management with GLPI</li>
-    <li>Remote Support using Remmina</li>
-    <li>Windows Workstation Troubleshooting</li>
-    <li>Python Desktop Automation with PyAutoGUI</li>
-    <li>Active Directory Administration</li>
-    <li>Windows Server 2022</li>
-    <li>Linux and Ubuntu Administration</li>
-    <li>DNS and Network Troubleshooting</li>
-    <li>TCP/IP Networking</li>
-    <li>User Account and Security Group Management</li>
-    <li>Group Policy</li>
-    <li>SMB Shares and NTFS Permissions</li>
-    <li>SSH and Remote Administration</li>
-    <li>Virtualization using VMware Workstation</li>
-    <li>Technical Documentation</li>
-</ul>
-
-<hr>
-
-<h2>Current Learning</h2>
-
-<ul>
-    <li>CompTIA A+</li>
-    <li>Microsoft 365 Administration</li>
-    <li>Windows and Linux Troubleshooting</li>
-    <li>Practical L1 IT Support Scenarios</li>
-</ul>
-
+    <section id="contact" class="contact-section">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Open to Junior IT Support opportunities</h2>
+        <p>Seeking Junior IT Support, L1 Help Desk, Service Desk and Desktop Support opportunities.</p>
+        <div class="contact-links">
+            <a href="mailto:Gershynel@gmail.com">Gershynel@gmail.com</a>
+            <a href="tel:+27743041553">074 304 1553</a>
+            <a href="https://github.com/Gershy96/it-portfolio" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://gershy96.github.io/it-portfolio/" target="_blank" rel="noopener noreferrer">Portfolio URL</a>
+        </div>
+    </section>
+</main>
+<footer class="site-footer">© 2026 Gershwin Nel · Junior IT Support Portfolio</footer>
 </body>
 </html>
